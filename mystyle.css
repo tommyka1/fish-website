@@ -757,6 +757,34 @@ nav .button.cta-nav:hover { color: white; opacity: 0.92; }
   box-shadow: 0 22px 50px -10px rgba(124, 92, 255, 0.9);
 }
 
+/* ERROR PAGE */
+.error-page {
+  min-height: 100vh;
+  background:
+    radial-gradient(circle at 20% 20%, rgba(0, 245, 212, 0.16), transparent 34%),
+    radial-gradient(circle at 80% 10%, rgba(255, 0, 128, 0.14), transparent 30%),
+    var(--bg);
+}
+.error-shell {
+  min-height: calc(100vh - 84px);
+  display: grid;
+  place-content: center;
+  padding: 96px 24px 48px;
+  text-align: center;
+}
+.error-shell h1 {
+  max-width: 760px;
+  margin: 0 0 18px;
+  font-size: clamp(2.2rem, 5vw, 4.8rem);
+  line-height: 0.96;
+}
+.error-shell p {
+  margin: 0 auto;
+  max-width: 560px;
+  color: var(--muted);
+  font-size: 1.15rem;
+}
+
 /* FOOTER */
 footer {
   padding: 60px 24px 30px;
